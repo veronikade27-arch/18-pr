@@ -1,0 +1,22 @@
+D:\Users\1213-9\Documents\2-ИСПд\Дисциплина\Есаулова\18 пр\obj\Debug\18 пр.csproj.AssemblyReference.cache
+D:\Users\1213-9\Documents\2-ИСПд\Дисциплина\Есаулова\18 пр\obj\Debug\_18_пр.Form1.resources
+D:\Users\1213-9\Documents\2-ИСПд\Дисциплина\Есаулова\18 пр\obj\Debug\_18_пр.Properties.Resources.resources
+D:\Users\1213-9\Documents\2-ИСПд\Дисциплина\Есаулова\18 пр\obj\Debug\18 пр.csproj.GenerateResource.cache
+D:\Users\1213-9\Documents\2-ИСПд\Дисциплина\Есаулова\18 пр\obj\Debug\18 пр.csproj.CoreCompileInputs.cache
+D:\Users\1213-9\Documents\2-ИСПд\Дисциплина\Есаулова\18 пр\bin\Debug\18 пр.exe.config
+D:\Users\1213-9\Documents\2-ИСПд\Дисциплина\Есаулова\18 пр\bin\Debug\18 пр.exe
+D:\Users\1213-9\Documents\2-ИСПд\Дисциплина\Есаулова\18 пр\bin\Debug\18 пр.pdb
+D:\Users\1213-9\Documents\2-ИСПд\Дисциплина\Есаулова\18 пр\obj\Debug\18 пр.exe
+D:\Users\1213-9\Documents\2-ИСПд\Дисциплина\Есаулова\18 пр\obj\Debug\18 пр.pdb
+D:\Users\1213-9\Documents\2-ИСПд\Дисциплина\Есаулова\18 пр\obj\Debug\_18_пр.Form2.resources
+C:\Users\Yappy\Documents\18пр\18 пр\bin\Debug\18 пр.exe.config
+C:\Users\Yappy\Documents\18пр\18 пр\bin\Debug\18 пр.exe
+C:\Users\Yappy\Documents\18пр\18 пр\bin\Debug\18 пр.pdb
+C:\Users\Yappy\Documents\18пр\18 пр\obj\Debug\18 пр.csproj.AssemblyReference.cache
+C:\Users\Yappy\Documents\18пр\18 пр\obj\Debug\_18_пр.Form1.resources
+C:\Users\Yappy\Documents\18пр\18 пр\obj\Debug\_18_пр.Form2.resources
+C:\Users\Yappy\Documents\18пр\18 пр\obj\Debug\_18_пр.Properties.Resources.resources
+C:\Users\Yappy\Documents\18пр\18 пр\obj\Debug\18 пр.csproj.GenerateResource.cache
+C:\Users\Yappy\Documents\18пр\18 пр\obj\Debug\18 пр.csproj.CoreCompileInputs.cache
+C:\Users\Yappy\Documents\18пр\18 пр\obj\Debug\18 пр.exe
+C:\Users\Yappy\Documents\18пр\18 пр\obj\Debug\18 пр.pdb
